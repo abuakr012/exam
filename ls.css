@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+body {
+  background-color: #1B3764;
+  color: white;
+}
+.s1 {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.blok1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+.blok1 .q1 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.foto1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 28px;
+  font-weight: 400;
+}
+.foto1 img {
+  width: 28px;
+  height: auto;
+}
+.icons {
+  display: flex;
+  gap: 10px;
+}
+.icon1,.icon2,.icon3 {
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  color: #1B3764;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.navig {
+  display: flex;
+  gap: 30px;
+}
+.info,.info-active {
+  font-size: 16px;
+}
+.info-active {
+  color: #FFCA42;
+}
+.kart {
+  font-size: 20px;
+}
+.btn1 {
+  background-color: #FFCA42;
+  color: #1B3764;
+  border: 0;
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.malumot {
+  width: 52%;
+}
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.yellow {
+  width: 35px;
+  height: 2px;
+  background-color: #FFCA42;
+  display: inline-block;
+}
+.text-info {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+.text-for-info {
+  color: #B4C7E7;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 50px;
+}
+.btn2 {
+  background-color: #FFCA42;
+  color: #1B3764;
+  border: 0;
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.btn3 {
+  border: 0;
+  border-bottom: 1px solid white;
+  color: white;
+  padding-bottom: 5px;
+  font-size: 17px;
+}
+.radio {
+  display: flex;
+  gap: 50px;
+}
+.radio .q1,.radio .q2,.radio .q3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.radio input{
+  accent-color: #FFCA42;
+  width: 14px;
+  height: 14px;
+}
+.text-radio {
+  font-size: 20px;
+  font-weight: 400;
+}
+.time {
+  width: 100%;
+  color: rgb(185, 203, 234);
+  padding-left: 24px;
+  font-size: 15px;
+}
+.foto-fanarik {
+  position: absolute;
+  top: 130px;
+  right: 99px;
+  width: 500px;
+  display: flex;
+  justify-content: flex-end;
+}
+.foto-fanarik img {
+  max-width: 400px;
+  height: auto;
+  display: block;
+}
