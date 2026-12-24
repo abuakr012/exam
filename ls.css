@@ -487,3 +487,78 @@ body {
   height: auto;
   display: block;
 }
+
+
+
+
+
+.s6 {
+  background-color: white;
+  color: #1B3764;
+  padding: 100px 20px;
+}
+.blok6{
+  text-align: center;
+  margin-bottom: 60px;
+}
+.learn{
+  font-size: 42px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+.yellow6 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: inline-block;
+}
+.blok6 {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+.kards-grid {
+  width: 610px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.learn-kard {
+  width: 170px;
+  background-color: #F4F8FF;
+  padding: 35px 30px;
+}
+.num-circle {
+  width: 55px;
+  height: 55px;
+  background-color: #FFCA42;
+  color: #1B3764;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.learn-text {
+  font-size: 20px;
+  color: #1B3764;
+}
+.learn-foto {
+  position: relative;
+  width: 530px;
+}
+.learn-foto img {
+  width: 530px;
+  height: 630px;
+  display: block;
+}
+
+
+
+
+
+
