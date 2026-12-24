@@ -428,3 +428,62 @@ body {
   font-size: 15px;
   color: #898c8f;
 }
+
+
+
+
+
+
+
+
+
+.s5 {
+  background-color: #1B3764;
+  color: white;
+  padding: 80px 20px;
+}
+.blok5 {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 55px;
+}
+.copy-info {
+  width: 50%;
+}
+.copy{
+  font-size: 42px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+.yellow5 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: inline-block;
+  margin-bottom: 25px;
+}
+.copy-text {
+  font-size: 15px;
+  color: rgb(210, 224, 248);
+  margin-bottom: 35px;
+}
+.btn-today {
+  background-color: #1B3764;
+  color: white;
+  border: 2px solid #FFCA42;
+  padding: 15px 40px;
+  font-size: 17px;
+}
+.copy-img {
+  width: 48%;
+  display: flex;
+  justify-content: flex-end;
+}
+.copy-img img {
+  max-width: 520px;
+  height: auto;
+  display: block;
+}
