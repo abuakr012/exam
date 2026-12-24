@@ -367,3 +367,64 @@ body {
   font-size: 15px;
   margin-bottom: 4px;
 }
+
+
+
+
+
+.s4 {
+  background-color: white;
+  color: #1B3764;
+  padding: 100px 20px;
+}
+.blok4 {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.trusted {
+  font-size: 42px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.yellow4 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: inline-block;
+}
+.boxi-trusted {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  text-align: center;
+}
+.brand1,.brand-kard {
+  width: 23%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.brand-img {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.brand-img img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+.brand-nom {
+  font-size: 24px;
+  font-weight: 500;
+  color: #1B3764;
+  margin-bottom: 15px;
+}
+.brand-text {
+  font-size: 15px;
+  color: #898c8f;
+}
