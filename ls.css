@@ -562,3 +562,81 @@ body {
 
 
 
+.s7 {
+  background-color: #F4F8FF;
+  color: #1B3764;
+  padding: 100px 20px;
+}
+.blok7 {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.chapter {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.yellow7 {
+  width: 50px;
+  height: 3px;
+  background-color: #FFCA42;
+  display: inline-block;
+}
+.chapters-grid {
+  width: 1200px;
+  margin: 0 auto 55px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+.chapter-kard {
+  width: 580px;
+  background-color: white;
+  padding: 40px 45px;
+  box-sizing: border-box;
+}
+.chapter-name {
+  font-size: 24px;
+  font-weight: normal;
+  color: #1B3764;
+  margin-bottom: 15px;
+}
+.chapter-dec {
+  font-size: 16px;
+  color: #969AA0;
+  margin-bottom: 22px;
+}
+.chapter-mat {
+  display: flex;
+  gap: 35px;
+  font-size: 15px;
+  color: #1B3764;
+}
+.dot7 {
+  width: 10px;
+  height: 10px;
+  background-color: #FFCA42;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+}
+.blok7-bottom {
+  text-align: center;
+}
+.btn-tal {
+  background-color: #FFCA42;
+  color: #1B3764;
+  border: 0;
+  padding: 18px 55px;
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+.note7 {
+  font-size: 15px;
+  color: #969AA0;
+  margin-bottom: 6px;
+}
+.link7 {
+  color: #1B3764;
+}
