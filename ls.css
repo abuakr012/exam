@@ -920,3 +920,97 @@ body {
   border: 0;
   font-size: 17px;
 }
+
+
+
+
+
+
+.s11 {
+  background-color: #1B3764;
+  color: white;
+  padding: 80px 20px 30px;
+}
+.blok11 {
+  max-width: 1200px;
+  margin: 0 auto 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+.footer {
+  width: 260px;
+}
+.gog {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+.gog-icon {
+  width: 25px;
+  height: 25px;
+  border: 2px solid #FFCA42;
+  display: inline-block;
+}
+.gog-text {
+  font-size: 28px;
+  color: white;
+}
+.sec {
+  display: flex;
+  gap: 10px;
+}
+.boxs {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #FFCA42;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+.f-col,.footer-col {
+  width: 200px;
+}
+.col-kontakt {
+  width: 340px;
+}
+.footer-lil,.footer-title {
+  font-size: 25px;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 25px;
+}
+.item {
+  font-size: 15px;
+  color: #B4C7E7;
+  margin-bottom: 15px;
+}
+.kontakt-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+.adres,.email,.tel {
+  width: 90px;
+  font-size: 15px;
+  color: white;
+}
+.val {
+  font-size: 15px;
+  color: #B4C7E7;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+}
+.kop {
+  font-size: 15px;
+  color: #B4C7E7;
+}
+.kop-white {
+  color: white;
+}
