@@ -10,7 +10,7 @@ body {
 .s1 {
   height: 600px;
   padding-bottom: 180px;
-  width: 1200px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 30px 20px;
   display: flex;
@@ -857,4 +857,66 @@ body {
 .art-data{
   font-size: 15px;
   color: #1B3764;
+}
+
+
+
+
+
+
+
+
+
+.s10 {
+  background-color: white;
+  padding: 90px 20px;
+}
+.blok10 {
+  width: 1200px;
+  margin: 0 auto;
+  background-color: #FFCA42;
+  padding: 95px 60px;
+  text-align: center;
+}
+.get{
+  font-size: 42px;
+  font-weight: normal;
+  color: #1B3764;
+  margin-bottom: 15px;
+}
+.yellow10 {
+  width: 50px;
+  height: 3px;
+  background-color: #1B3764;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.get-text {
+  width: 520px;
+  margin: 0 auto 40px;
+  font-size: 16px;
+  color: black;
+}
+.form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.input{
+  width: 460px;
+  height: 60px;
+  background-color: white;
+  border: none;
+  padding: 0 22px;
+  font-size: 16px;
+  color: #1B3764;
+}
+.pod{
+  width: 240px;
+  height: 60px;
+  background-color: #1B3764;
+  color: white;
+  border: 0;
+  font-size: 17px;
 }
