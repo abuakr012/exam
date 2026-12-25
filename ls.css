@@ -1,6 +1,7 @@
 *{
     margin: 0;
     font-family: sans-serif;
+    box-sizing: border-box;
 }
 
 body {
@@ -8,7 +9,7 @@ body {
   color: white;
 }
 .s1 {
-  height: 600px;
+  height: 650px;
   padding-bottom: 180px;
   max-width: 1200px;
   margin: 0 auto;
